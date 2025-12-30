@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Firearm Forms Management Application
 
-## Getting Started
+A modern web application built with Next.js 16, React 19, TypeScript, and Supabase for managing firearm-related forms including special orders, transfers, and suppressor approvals.
 
-First, run the development server:
+## Features
+
+- **Special Order Forms** - Track customer special orders for firearms
+- **Inbound Firearm Transfers** - Record incoming firearm transfers
+- **Suppressor Approvals** - Manage NFA suppressor approval process
+- **Outbound Firearm Transfers** - Track outgoing firearm transfers
+- **Fastbound Integration** - Webhook support for Fastbound API
+- **Responsive Design** - Works on desktop and mobile devices
+- **Real-time Updates** - Instant data persistence with Supabase
+
+## Quick Start
+
+### 1. Install Dependencies
+
+```bash
+npm install
+```
+
+### 2. Set Up Environment Variables
+
+Copy the template and add your credentials:
+
+```bash
+cp env.template .env.local
+```
+
+Edit `.env.local`:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+FASTBOUND_API_KEY=your_fastbound_api_key
+FASTBOUND_API_URL=https://api.fastbound.com
+```
+
+### 3. Set Up Supabase Database
+
+See [SETUP.md](./SETUP.md) for detailed database setup instructions.
+
+### 4. Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework:** Next.js 16 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS 4
+- **UI Components:** Radix UI + shadcn/ui
+- **Database:** Supabase (PostgreSQL)
+- **Form Handling:** React Hook Form
+- **Icons:** Lucide React
 
-## Learn More
+## Documentation
 
-To learn more about Next.js, take a look at the following resources:
+- [Setup Guide](./SETUP.md) - Complete setup and database configuration
+- [Next.js Documentation](https://nextjs.org/docs)
+- [Supabase Documentation](https://supabase.com/docs)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Deploy to Vercel:
 
-## Deploy on Vercel
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Remember to add all environment variables in your Vercel project settings.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+This project is provided as-is for your use.
